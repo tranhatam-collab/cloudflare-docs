@@ -6,8 +6,8 @@ This file helps AI agents understand the structure, tooling, and conventions of 
 
 This is the source for [developers.cloudflare.com](https://developers.cloudflare.com). It is an **Astro** site using the **Starlight** documentation framework. Content is authored in **MDX** (Markdown + JSX). The site is deployed as a Cloudflare Worker.
 
-- **Node.js**: 22.x (pinned via Volta)
-- **Package manager**: npm (use `npm ci` to install)
+- **Node.js**: 24.x (see `package.json` `engines.node`: `^24.14.0`; `.nvmrc` / `.node-version`)
+- **Package manager**: npm (use `npm ci` to install; `packageManager` pins `npm@11.9.0`)
 - **Primary branch**: `production` (not `main`)
 
 ## Directory structure
